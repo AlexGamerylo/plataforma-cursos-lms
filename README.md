@@ -54,8 +54,8 @@ Código privado: no se puede ejecutar.
 
 | Indicador | Valor |
 | :--- | :--- |
-| Commits totales | 0 |
-| Issues/PRs fusionados | x |
+| Commits totales | 4 |
+| Issues/PRs fusionados | 1/1 issues · 1/1 PRs |
 | Módulos en `lms-core` | 21 |
 | Cambios cerrados en auditoría interna | 21/21 |
 | Cobertura de pruebas | Verificación E2E y smoke tests con Playwright |
